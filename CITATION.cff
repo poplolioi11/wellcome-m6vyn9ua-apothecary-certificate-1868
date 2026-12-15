@@ -1,0 +1,41 @@
+{
+  "cff-version": "1.2.0",
+  "type": "dataset",
+  "title": "倫敦藥劑師公會資格證書（1868） / Society of Apothecaries of London, Certificate of Qualification (1868) — Wellcome Collection, EPH++4:18",
+  "version": "0.2.0",
+  "message": "Cite the fixed version and source canvas or line identifier.",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "abstract": "On 7 May 1868 the Court of Examiners of the Society of Apothecaries of London certified that Barnard John Lee had passed an examination and was qualified to practise as an apothecary. Issued at Apothecaries Hall, this certificate in Wellcome Collection (EPH++4:18) records the statutory basis of practice in England and Wales, examination in medicine and the examiners’ signatures. It documents the relationship between medical training and apothecaries’ professional qualifications in nineteenth-century Britain. The transcription covers the single digitised face in 32 units. Diplomatic and reading-order TXT, JSON, TEI XML and annotation TSV link the text to the source through shared identifiers. Both AI readings were checked against the image. Uncertain readings are marked. No expert review has been performed.",
+  "keywords": [
+    "醫學史",
+    "History of Medicine",
+    "醫療職業",
+    "Medical Professions",
+    "歷史文書",
+    "Historical Documents",
+    "數位人文",
+    "Digital Humanities",
+    "英國醫學史",
+    "British Medical History",
+    "藥學史",
+    "History of Pharmacy",
+    "醫學教育",
+    "Medical Education",
+    "藥劑師",
+    "Apothecaries",
+    "醫療執業資格",
+    "Medical Licensing",
+    "職業考試",
+    "Professional Examinations",
+    "倫敦",
+    "London"
+  ],
+  "doi": "10.5281/zenodo.25220587",
+  "url": "https://doi.org/10.5281/zenodo.25220587"
+}

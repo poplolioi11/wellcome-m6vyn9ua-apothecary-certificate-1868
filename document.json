@@ -1,0 +1,890 @@
+{
+  "schema": "antique-trial-transcription/1",
+  "title": "倫敦藥劑師公會資格證書（1868） / Society of Apothecaries of London, Certificate of Qualification (1868) — Wellcome Collection, EPH++4:18",
+  "version": "0.2.0",
+  "publication_status": "version-doi-assigned-before-publication",
+  "quality": "all-canvas-image-adjudicated",
+  "human_full_collation": "not-performed",
+  "source": {
+    "title": "We, the court of examiners, chosen and appointed by the master, wardens and assistants of the Society of the Art and Mystery of Apothecaries of the City of London in pursuance of a certain Act of Parliament passed in the 55th year of the reign of his majesty King George the third entitled an Act for the better regulating the practice of apothecaries throughout England and Wales, do hereby by virtue of the power & authority invested by the said Act certify that ... has been by us carefully and deliberately examined as to his skills & abilities in the science & practice of medicine ... duly qualified as an apothecary.",
+    "catalogue": "https://wellcomecollection.org/works/m6vyn9ua",
+    "manifest": "https://iiif.wellcomecollection.org/presentation/v2/b20052959",
+    "manifest_sha256": "1adea0e9e6c2c2f276dc9654764da472fc93600a03d4726b569bd329146ff3d0",
+    "institution": "Wellcome Collection",
+    "shelfmark": "EPH++4:18; b20052959",
+    "language": "en"
+  },
+  "pages": [
+    {
+      "id": "https://iiif.wellcomecollection.org/presentation/b20052959/canvases/B20052959.JP2",
+      "label": "1",
+      "image_sha256": "c3c1533f3d2e603497b86965882cc46741e491490e988f1030c56c887335a83f",
+      "state": "reviewed",
+      "note": "A long horizontal panel below the two unicorns and the shield carries the only lettering in the engraved headpiece. Pale embossed device overlapping the left edge of the writing. Relief checked against the colour image and a local contrast view of the scroll. Engraved opening in blackletter, capitals and sloping script. The edge of the applied seal covers part of the second line. The first double s was also checked at native scale. The large territorial heading is followed by a lighter engraved line and darker handwriting resting on a rule. The short line ending Medicine. is centred. The second filled line repeats the name, followed by a separate sentence fragment in engraving. Date filled in two parts over the engraved rule. The place is below and to the left. The two decorated braces surround a single rotated heading between the two columns. Six signed lines to the left of the brace. Chairman is engraved after the first signature. Faint brown pen movements across the horizontal guides have not been expanded from external names. Six further lines to the right of the vertical ornament, including a highly flourished fifth signature. A separate dark hand on the last rule is followed by an engraved title.",
+      "columns": [
+        {
+          "id": "p0001-r01-l001",
+          "text": "OPIFERQUE PER ORBEM DICOR.",
+          "layer": "graphic-label",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "graphic-label",
+          "source_region_bbox": [
+            1065,
+            469,
+            4489,
+            2713
+          ],
+          "region": "arms-and-panel"
+        },
+        {
+          "id": "p0001-r02-l001",
+          "text": "OPIFER QUE PER ORBEM DICOR",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 6,
+              "reading": "OPIFER",
+              "candidates": [
+                "OP□FER"
+              ],
+              "reason": "The ribbon has a small split cutting through the middle strokes of the first group."
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "paratext",
+          "structural_note": "Embossed motto on the lower scroll. The separation before QUE differs from the engraved caption.",
+          "source_region_bbox": [
+            57,
+            2254,
+            1112,
+            3306
+          ],
+          "region": "left-roundel"
+        },
+        {
+          "id": "p0001-r03-l001",
+          "text": "We, THE COURT OF EXAMINERS, chosen and appointed",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "source_region_bbox": [
+            893,
+            2701,
+            4894,
+            3512
+          ],
+          "region": "opening-five-lines"
+        },
+        {
+          "id": "p0001-r03-l002",
+          "text": "by the Master, Wardens and Aſsistants of the Society of the Art and Mystery of",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 2,
+              "reading": "by",
+              "candidates": [
+                "by"
+              ],
+              "reason": "The left side of the first letter lies beneath the edge of the seal. A slant and a small lower stroke remain."
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "source_region_bbox": [
+            893,
+            2701,
+            4894,
+            3512
+          ],
+          "region": "opening-five-lines"
+        },
+        {
+          "id": "p0001-r03-l003",
+          "text": "Apothecaries of the City of London in pursuance of a certain Act of",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "source_region_bbox": [
+            893,
+            2701,
+            4894,
+            3512
+          ],
+          "region": "opening-five-lines"
+        },
+        {
+          "id": "p0001-r03-l004",
+          "text": "Parliament paſsed in the 55th Year of the Reign of His Majesty King George",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [
+            {
+              "after": 27,
+              "kind": "superscript",
+              "form": "th",
+              "position": "above baseline",
+              "certainty": "high",
+              "display": ""
+            }
+          ],
+          "source_kind": "line",
+          "structural_note": "The first s in paſsed is long. Two parallel low strokes under the ordinal ending are distinct from its two raised letters.",
+          "source_region_bbox": [
+            893,
+            2701,
+            4894,
+            3512
+          ],
+          "region": "opening-five-lines",
+          "table_cells": {
+            "regnal_year": "55th",
+            "sovereign_as_written": "King George"
+          }
+        },
+        {
+          "id": "p0001-r03-l005",
+          "text": "the Third entitled an Act for better regulating the Practice of Apothecaries",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "source_region_bbox": [
+            893,
+            2701,
+            4894,
+            3512
+          ],
+          "region": "opening-five-lines"
+        },
+        {
+          "id": "p0001-r04-l001",
+          "text": "THROUGHOUT ENGLAND AND WALES,",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            848,
+            3473,
+            4890,
+            4047
+          ],
+          "region": "capital-line-and-two-lines"
+        },
+        {
+          "id": "p0001-r04-l002",
+          "text": "do hereby by virtue of the power & authority in us vested by the said Act certify that",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "source_region_bbox": [
+            848,
+            3473,
+            4890,
+            4047
+          ],
+          "region": "capital-line-and-two-lines"
+        },
+        {
+          "id": "p0001-r04-l003",
+          "text": "Barnard John Lee",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "source_region_bbox": [
+            848,
+            3473,
+            4890,
+            4047
+          ],
+          "region": "capital-line-and-two-lines",
+          "table_cells": {
+            "examinee": "Barnard John Lee"
+          },
+          "structural_note": "First manuscript name in the formula."
+        },
+        {
+          "id": "p0001-r05-l001",
+          "text": "has been by us carefully and deliberately examined as to his skill & abilities",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "source_region_bbox": [
+            874,
+            3989,
+            4737,
+            4998
+          ],
+          "region": "body-and-second-entry"
+        },
+        {
+          "id": "p0001-r05-l002",
+          "text": "in the Science & Practice of Medicine.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "source_region_bbox": [
+            874,
+            3989,
+            4737,
+            4998
+          ],
+          "region": "body-and-second-entry"
+        },
+        {
+          "id": "p0001-r05-l003",
+          "text": "& as to his fitneſs & qualification to practise as an Apothecary, and we do hereby for",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "structural_note": "The first of the double s letters in fitneſs has a high loop and a long descending stroke.",
+          "source_region_bbox": [
+            874,
+            3989,
+            4737,
+            4998
+          ],
+          "region": "body-and-second-entry"
+        },
+        {
+          "id": "p0001-r05-l004",
+          "text": "& on behalf of the Master Wardens & Society, further certify that the said",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "structural_note": "An isolated round point appears above the end of Wardens.",
+          "source_region_bbox": [
+            874,
+            3989,
+            4737,
+            4998
+          ],
+          "region": "body-and-second-entry"
+        },
+        {
+          "id": "p0001-r05-l005",
+          "text": "Barnard John Lee",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "source_region_bbox": [
+            874,
+            3989,
+            4737,
+            4998
+          ],
+          "region": "body-and-second-entry",
+          "table_cells": {
+            "qualified_person": "Barnard John Lee"
+          },
+          "structural_note": "Second manuscript name in the formula."
+        },
+        {
+          "id": "p0001-r05-l006",
+          "text": "is duly qualified to practise as an Apothecary",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "source_region_bbox": [
+            874,
+            3989,
+            4737,
+            4998
+          ],
+          "region": "body-and-second-entry",
+          "table_cells": {
+            "qualification": "Apothecary"
+          }
+        },
+        {
+          "id": "p0001-r06-l001",
+          "text": "dated this 7th day of May 1868",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [
+            {
+              "after": 12,
+              "kind": "superscript",
+              "form": "th",
+              "position": "above baseline",
+              "certainty": "high",
+              "display": ""
+            }
+          ],
+          "source_kind": "form-line",
+          "structural_note": "Tiny low ink point follows this. Two short marks are beneath the raised th.",
+          "source_region_bbox": [
+            2127,
+            5005,
+            4646,
+            5434
+          ],
+          "region": "date-and-place",
+          "table_cells": {
+            "day": "7th",
+            "month": "May",
+            "year": "1868"
+          }
+        },
+        {
+          "id": "p0001-r06-l002",
+          "text": "Apothecaries Hall, London.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "source_region_bbox": [
+            2127,
+            5005,
+            4646,
+            5434
+          ],
+          "region": "date-and-place",
+          "table_cells": {
+            "hall": "Apothecaries Hall",
+            "place": "London"
+          }
+        },
+        {
+          "id": "p0001-r07-l001",
+          "text": "Examiners",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "structural_note": "Printed vertically between the signature columns, read once before both lists.",
+          "source_region_bbox": [
+            2540,
+            5444,
+            3098,
+            6752
+          ],
+          "region": "vertical-divider"
+        },
+        {
+          "id": "p0001-r08-l001",
+          "text": "Robert Norton Chairman",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 7,
+              "end": 13,
+              "reading": "Norton",
+              "candidates": [
+                "Nolton"
+              ],
+              "reason": "The short middle strokes run into a tall diagonal and the final loop curls down."
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "source_region_bbox": [
+            886,
+            5410,
+            2747,
+            6783
+          ],
+          "region": "left-column",
+          "table_cells": {
+            "signature": "Robert Norton",
+            "office": "Chairman"
+          }
+        },
+        {
+          "id": "p0001-r08-l002",
+          "text": "Edward Bradford",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 7,
+              "end": 15,
+              "reading": "Bradford",
+              "candidates": [
+                "Bradfield"
+              ],
+              "reason": "Thin, strongly sloping strokes leave the intermediate vowels open."
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "source_region_bbox": [
+            886,
+            5410,
+            2747,
+            6783
+          ],
+          "region": "left-column",
+          "table_cells": {
+            "signature": "Edward Bradford"
+          }
+        },
+        {
+          "id": "p0001-r08-l003",
+          "text": "John Hainworth",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 5,
+              "end": 14,
+              "reading": "Hainworth",
+              "candidates": [
+                "Hainsworth",
+                "Ainworth",
+                "Ainsworth"
+              ],
+              "reason": "The opening strokes overlap and there is very little separation between n and the next low stroke."
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "source_region_bbox": [
+            886,
+            5410,
+            2747,
+            6783
+          ],
+          "region": "left-column",
+          "table_cells": {
+            "signature": "John Hainworth"
+          }
+        },
+        {
+          "id": "p0001-r08-l004",
+          "text": "Richard H Robertson",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 8,
+              "end": 9,
+              "reading": "H",
+              "candidates": [
+                "W"
+              ],
+              "reason": "The upper stroke links the initial to the opening of the surname."
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "source_region_bbox": [
+            886,
+            5410,
+            2747,
+            6783
+          ],
+          "region": "left-column",
+          "table_cells": {
+            "signature": "Richard H Robertson"
+          }
+        },
+        {
+          "id": "p0001-r08-l005",
+          "text": "T □ing□ne.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 10,
+              "reading": "T □ing□ne.",
+              "candidates": [
+                "T Vingrine.",
+                "J □ing□ne."
+              ],
+              "reason": "The horizontal head connects two tall strokes. The central descending loop is distinct but the following strokes are compressed."
+            }
+          ],
+          "gaps": [
+            {
+              "offset": 2,
+              "extent": "unknown",
+              "reason": "Insufficiently differentiated cursive strokes on this line."
+            },
+            {
+              "offset": 6,
+              "extent": "unknown",
+              "reason": "Insufficiently differentiated cursive strokes on this line."
+            }
+          ],
+          "marks": [],
+          "source_kind": "form-line",
+          "structural_note": "Short fifth signature with a detached mark above and a dark stop to the right.",
+          "source_region_bbox": [
+            886,
+            5410,
+            2747,
+            6783
+          ],
+          "region": "left-column",
+          "table_cells": {
+            "signature": "T □ing□ne."
+          }
+        },
+        {
+          "id": "p0001-r08-l006",
+          "text": "James Parratt",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 6,
+              "end": 13,
+              "reading": "Parratt",
+              "candidates": [
+                "Parratt",
+                "Parrish",
+                "Parrott"
+              ],
+              "reason": "The final pair of slants leads straight into a long return under the rule."
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "source_region_bbox": [
+            886,
+            5410,
+            2747,
+            6783
+          ],
+          "region": "left-column",
+          "table_cells": {
+            "signature": "James Parratt"
+          }
+        },
+        {
+          "id": "p0001-r09-l001",
+          "text": "Robt. H. Semple",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 9,
+              "end": 15,
+              "reading": "Semple",
+              "candidates": [
+                "Temple"
+              ],
+              "reason": "The capital is a long curved loop and the middle humps are low."
+            }
+          ],
+          "gaps": [],
+          "marks": [
+            {
+              "after": 3,
+              "kind": "superscript",
+              "form": "t",
+              "position": "above baseline",
+              "certainty": "high",
+              "display": ""
+            }
+          ],
+          "source_kind": "form-line",
+          "structural_note": "The final t of the abbreviated first name is raised.",
+          "source_region_bbox": [
+            2971,
+            5414,
+            4829,
+            6767
+          ],
+          "region": "right-column",
+          "table_cells": {
+            "signature": "Robt. H. Semple"
+          }
+        },
+        {
+          "id": "p0001-r09-l002",
+          "text": "Charles Taylor",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "source_region_bbox": [
+            2971,
+            5414,
+            4829,
+            6767
+          ],
+          "region": "right-column",
+          "table_cells": {
+            "signature": "Charles Taylor"
+          }
+        },
+        {
+          "id": "p0001-r09-l003",
+          "text": "Thomas R. Wheeler.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 7,
+              "end": 9,
+              "reading": "R.",
+              "candidates": [
+                "R",
+                "P."
+              ],
+              "reason": "The initial has a thin foot running into a point on the rule."
+            },
+            {
+              "start": 10,
+              "end": 18,
+              "reading": "Wheeler.",
+              "candidates": [
+                "Wheelo."
+              ],
+              "reason": "The last letters join in an almost closed oval."
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "source_region_bbox": [
+            2971,
+            5414,
+            4829,
+            6767
+          ],
+          "region": "right-column",
+          "table_cells": {
+            "signature": "Thomas R. Wheeler."
+          }
+        },
+        {
+          "id": "p0001-r09-l004",
+          "text": "John Randall",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 5,
+              "end": 12,
+              "reading": "Randall",
+              "candidates": [
+                "Randal"
+              ],
+              "reason": "The two final rising strokes differ markedly in height."
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "source_region_bbox": [
+            2971,
+            5414,
+            4829,
+            6767
+          ],
+          "region": "right-column",
+          "table_cells": {
+            "signature": "John Randall"
+          }
+        },
+        {
+          "id": "p0001-r09-l005",
+          "text": "John S Clive",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 12,
+              "reading": "John S Clive",
+              "candidates": [
+                "John S. Clive",
+                "J□ S Lives"
+              ],
+              "reason": "Several loops overlap at the start. The second capital and the final letters are partly enclosed by a returning oval."
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "structural_note": "Fifth signature in the right-hand column.",
+          "source_region_bbox": [
+            2971,
+            5414,
+            4829,
+            6767
+          ],
+          "region": "right-column",
+          "table_cells": {
+            "signature": "John S Clive"
+          }
+        },
+        {
+          "id": "p0001-r09-l006",
+          "text": "Francis C. Webb",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 7,
+              "reading": "Francis",
+              "reason": "Low overlapping strokes after Fran.",
+              "candidates": []
+            },
+            {
+              "start": 8,
+              "end": 15,
+              "reading": "C. Webb",
+              "reason": "The open initial approaches the broad capital W and the terminal loops merge into one flourish.",
+              "candidates": []
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "form-line",
+          "source_region_bbox": [
+            2971,
+            5414,
+            4829,
+            6767
+          ],
+          "region": "right-column",
+          "table_cells": {
+            "signature": "Francis C. Webb"
+          }
+        },
+        {
+          "id": "p0001-r10-l001",
+          "text": "Wm. P. Brodribb Secretary",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 7,
+              "end": 15,
+              "reading": "Brodribb",
+              "candidates": [
+                "Brudribb",
+                "Brodribbe"
+              ],
+              "reason": "The small open strokes after Br and the last two similar tall stems make the spelling tentative."
+            }
+          ],
+          "gaps": [],
+          "marks": [
+            {
+              "after": 1,
+              "kind": "superscript",
+              "form": "m",
+              "position": "above baseline",
+              "certainty": "high",
+              "display": ""
+            }
+          ],
+          "source_kind": "form-line",
+          "structural_note": "The m after W is raised.",
+          "source_region_bbox": [
+            1929,
+            6663,
+            4206,
+            6997
+          ],
+          "region": "bottom-line",
+          "table_cells": {
+            "signature": "Wm. P. Brodribb",
+            "office": "Secretary"
+          }
+        }
+      ]
+    }
+  ],
+  "version_doi": "10.5281/zenodo.25220587",
+  "concept_doi": "10.5281/zenodo.25220586"
+}
